@@ -22,10 +22,17 @@ A small `SKILL.md` for sanity-checking electronics lab circuits before powering 
 For **Claude Code** (global install):
 
 ```bash
-git clone [https://github.com/ParisGiagtzis/prelab-circuit-check.git](https://github.com/ParisGiagtzis/prelab-circuit-check.git) ~/.claude/skills/prelab-circuit-check
+git clone https://github.com/ParisGiagtzis/prelab-circuit-check.git ~/.claude/skills/prelab-circuit-check
 ```
 
-For a **single project**, put the same `prelab-circuit-check/` folder inside `.claude/skills/` in your project root. For other tools that support agent skills, drop the folder into that tool's skills directory, or paste `SKILL.md` directly into project/system instructions if skills are not supported.
+For a **single project**, clone it into the project's Claude skills directory:
+
+```bash
+mkdir -p .claude/skills
+git clone https://github.com/ParisGiagtzis/prelab-circuit-check.git .claude/skills/prelab-circuit-check
+```
+
+For other tools that support agent skills, drop the folder into that tool's skills directory, or paste `SKILL.md` directly into project/system instructions if skills are not supported.
 
 ## Example prompt
 
