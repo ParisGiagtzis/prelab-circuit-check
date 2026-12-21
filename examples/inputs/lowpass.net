@@ -1,0 +1,6 @@
+* C:\Users\student\prelab3\lowpass.asc
+V1 in 0 SINE(0 1 1k)
+R1 in out 1M
+C1 out 0 100n
+.tran 20m
+.end
