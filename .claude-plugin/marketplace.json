@@ -1,0 +1,30 @@
+{
+  "name": "prelab-circuit-check",
+  "owner": {
+    "name": "Paraskevas Giagtzis",
+    "url": "https://github.com/ParisGiagtzis"
+  },
+  "metadata": {
+    "description": "Pre-power-up circuit check for electronics labs.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "prelab-circuit-check",
+      "source": "./",
+      "version": "1.0.0",
+      "description": "Pre-power-up review of electronics lab circuits from a breadboard photo, schematic, LTspice file or description: units, wiring, ratings, DMM and scope hazards.",
+      "category": "education",
+      "keywords": [
+        "electronics",
+        "circuits",
+        "breadboard",
+        "ltspice",
+        "oscilloscope",
+        "multimeter",
+        "education",
+        "safety"
+      ]
+    }
+  ]
+}
